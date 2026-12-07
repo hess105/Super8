@@ -22,3 +22,6 @@ Hardware/DriverBoard/.history/
 # keep the printable STLs
 !CAD/print/*.stl
 *.blend1
+
+# README images
+!Hardware/DriverBoard/board_connections.jpg

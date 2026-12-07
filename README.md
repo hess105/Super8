@@ -53,6 +53,12 @@ Printed parts are about 650 g of filament (estimate) plus the electronics case. 
 
 ## Driver board
 
+<div align="center">
+<img src="Hardware/DriverBoard/board_connections.jpg" alt="Driver board with each connection labelled: motor headers and pinout, 24 V inputs, fuse, switch, Pico, drivers, LEDs and pull-up resistors" width="900">
+</div>
+
+<br>
+
 ### The fault
 
 **This board revision has a fault:** each driver socket's two rows are 15.24 mm apart, but the TMC2209 modules need 12.7 mm.
