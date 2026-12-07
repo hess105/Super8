@@ -1,0 +1,24 @@
+*.FCStd1
+*.stl
+*.mp4
+*.cmd
+*.png
+*.jpg
+
+.DS_Store
+scans/
+sim_scans/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# KiCad session files
+~*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
+Hardware/DriverBoard/.history/
+
+# keep the printable STLs
+!CAD/print/*.stl
+*.blend1

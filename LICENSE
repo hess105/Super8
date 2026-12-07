@@ -1,0 +1,4 @@
+Licenses differ by folder:
+
+- App/ and Firmware/: MIT (see the LICENSE file in each folder).
+- Hardware/ and CAD/: no license chosen yet; all rights reserved until one is added.
